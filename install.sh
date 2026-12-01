@@ -11,7 +11,7 @@
 set -euo pipefail
 
 VERSION="${VERSION:-1.0.0}"
-BASE_URL="${BASE_URL:-http://140.143.248.224:8000/releases}"
+BASE_URL="${BASE_URL:-https://www.dashi8.com/releases}"
 
 info() { echo -e "\033[36m==>\033[0m $*"; }
 ok()   { echo -e "\033[32m>> $*\033[0m"; }
